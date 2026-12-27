@@ -1,0 +1,2 @@
+package app.awaken.launchprobe;
+public class ProbeAlpha extends android.app.Activity {public void onCreate(android.os.Bundle b){super.onCreate(b);android.widget.TextView t=new android.widget.TextView(this);t.setText(getClass().getSimpleName()+" actually resumed");t.setGravity(17);t.setTextSize(24);setContentView(t);}protected void onResume(){super.onResume();sendBroadcast(new android.content.Intent("app.awaken.LAUNCH_RESUMED").setPackage("app.awaken.rpg").putExtra("component",getComponentName().flattenToString()));}}

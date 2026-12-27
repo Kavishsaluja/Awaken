@@ -1,0 +1,117 @@
+[
+  {
+    "path": "third_party/mediapipe/transport-backend-cct-R.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "path": "third_party/mediapipe/tasks-core-R.txt",
+    "sha256": "7b9482eeb535b5200f2b06cc033767d9a5d95205be3bf098c04365cf6e08264f",
+    "bytes": 12129
+  },
+  {
+    "path": "third_party/mediapipe/transport-runtime-AndroidManifest.xml",
+    "sha256": "b449992b2597e35167f641e08fe832437e6b64c3cc25f6a95929702dfb856895",
+    "bytes": 1826
+  },
+  {
+    "path": "third_party/mediapipe/transport-api-AndroidManifest.xml",
+    "sha256": "2f99ca1cd25b1dbf40720089bc2070d3095ad6c8ef198682f32ad00dded54bab",
+    "bytes": 1083
+  },
+  {
+    "path": "third_party/mediapipe/tasks-vision-R.txt",
+    "sha256": "7b9482eeb535b5200f2b06cc033767d9a5d95205be3bf098c04365cf6e08264f",
+    "bytes": 12129
+  },
+  {
+    "path": "third_party/mediapipe/dependencies.json",
+    "sha256": "5e074e3b367c1ff57f1d0e434533d5f63c54e0bbf3f981cc508072d7109e1255",
+    "bytes": 3581
+  },
+  {
+    "path": "third_party/mediapipe/transport-api-R.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "path": "third_party/mediapipe/transport-runtime-R.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "path": "third_party/mediapipe/transport-backend-cct-AndroidManifest.xml",
+    "sha256": "b743ade8445d6c60e347dcd95149cc2df9c5c232d075ce1e462e52f3644ed195",
+    "bytes": 1651
+  },
+  {
+    "path": "third_party/mediapipe/tasks-core-AndroidManifest.xml",
+    "sha256": "1a289da385ccbc6bc0b53f8f679152ba587ac5feaec49fafced23aa9f21dd25b",
+    "bytes": 259
+  },
+  {
+    "path": "third_party/mediapipe/tasks-vision-AndroidManifest.xml",
+    "sha256": "feb199660ada1715c4a71917814eff66b81309b343aad308143feb8b4b0f6ea1",
+    "bytes": 261
+  },
+  {
+    "path": "third_party/mediapipe/lib/tasks-core.jar",
+    "sha256": "d6abe63c079dbcfc4092fac936acbb5314cf186c0e9e780c31681d1f4c855356",
+    "bytes": 1391001
+  },
+  {
+    "path": "third_party/mediapipe/lib/flogger-system-backend.jar",
+    "sha256": "af7f9f049c79f67941e1e47637b20634594788398aa0aabcddbc7af0af3df5b1",
+    "bytes": 17116
+  },
+  {
+    "path": "third_party/mediapipe/lib/annotation.jar",
+    "sha256": "d38d63edb30f1467818d50aaf05f8a692dea8b31392a049bfa991b159ad5b692",
+    "bytes": 28478
+  },
+  {
+    "path": "third_party/mediapipe/lib/failureaccess.jar",
+    "sha256": "a171ee4c734dd2da837e4b16be9df4661afab72a41adaf31eb84dfdaf936ca26",
+    "bytes": 4617
+  },
+  {
+    "path": "third_party/mediapipe/lib/flogger.jar",
+    "sha256": "3145669db60c7b1d63b4e1f7137ea1a5de6ea91c516a68e8cfdd25794d81b7c4",
+    "bytes": 172930
+  },
+  {
+    "path": "third_party/mediapipe/lib/guava.jar",
+    "sha256": "caf0955aed29a1e6d149f85cfb625a89161b5cf88e0e246552b7ffa358204e28",
+    "bytes": 2603999
+  },
+  {
+    "path": "third_party/mediapipe/lib/protobuf-javalite.jar",
+    "sha256": "ae83d2b063988c4565462845269472ddc817117506b6e467a2c3222c96636829",
+    "bytes": 713994
+  },
+  {
+    "path": "third_party/mediapipe/lib/tasks-vision.jar",
+    "sha256": "8590c2896203f5f296515289a67cd1c43126df4992eb8006844bebb72c085dbc",
+    "bytes": 251894
+  },
+  {
+    "path": "third_party/mediapipe/jni/x86/libmediapipe_tasks_vision_jni.so",
+    "sha256": "dab3b6a776c1e5c4248def909a72ab6c6ae404a90ca41ea8de60320b5966a07c",
+    "bytes": 14696212
+  },
+  {
+    "path": "third_party/mediapipe/jni/x86_64/libmediapipe_tasks_vision_jni.so",
+    "sha256": "f7e5c87d95d10b185f6914bb0b4bee3924f8820237ff6d48aa67d341965a21b1",
+    "bytes": 12742712
+  },
+  {
+    "path": "third_party/mediapipe/jni/armeabi-v7a/libmediapipe_tasks_vision_jni.so",
+    "sha256": "fdbd0d684dead8ba8b512e27429a64fabd3b2b4aecb96e62708cc3cdcadf51da",
+    "bytes": 7237504
+  },
+  {
+    "path": "third_party/mediapipe/jni/arm64-v8a/libmediapipe_tasks_vision_jni.so",
+    "sha256": "2f1b4597af90032fad74e1ee2072825b830b7a99acc2c7aedc1f016f80f3eb62",
+    "bytes": 10325016
+  }
+]

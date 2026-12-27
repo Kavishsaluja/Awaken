@@ -1,0 +1,6 @@
+import app.awaken.rpg.DenialTiming;
+/** A single finite envelope with exactly three smooth maxima, not an endless flash loop. */
+public final class DenialTimingTest {
+ static int checks;static void ok(boolean value,String label){if(!value)throw new AssertionError(label);checks++;}
+ public static void main(String[] args){ok(DenialTiming.DURATION_MS==2400,"bounded duration");ok(DenialTiming.PULSES==3,"three pulses");ok(DenialTiming.pulse(-.5f)==0&&DenialTiming.pulse(1.5f)==0,"outside playback is dark");ok(DenialTiming.opacity(0)==0&&DenialTiming.opacity(1)==0,"soft entry and exit");int maxima=0;float before=0,last=0;for(int i=1;i<=2400;i++){float p=i/2400f,value=DenialTiming.pulse(p);if(last>before&&last>value)maxima++;before=last;last=value;if(value<0||value>1||!Float.isFinite(value))throw new AssertionError("bounded intensity");float alpha=DenialTiming.opacity(p);if(alpha<0||alpha>1||!Float.isFinite(alpha))throw new AssertionError("bounded opacity");}ok(maxima==3,"exactly three smooth maxima");ok(DenialTiming.QUIET_DURATION_MS<DenialTiming.DURATION_MS,"reduced motion has a short static notice");System.out.println("PASS "+checks+" finite denial envelope / pulse / reduced-motion assertions");}
+}

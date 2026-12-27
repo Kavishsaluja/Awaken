@@ -1,0 +1,9 @@
+package app.awaken.rpg;
+import java.util.*;
+class LocalFixtures {
+ static float[][] body(){float[][] p=new float[17][3];for(float[] q:p){q[0]=.5f;q[1]=.5f;q[2]=.95f;}point(p,0,.2f,.5f);point(p,5,.35f,.35f);point(p,6,.35f,.65f);point(p,7,.55f,.35f);point(p,8,.55f,.65f);point(p,9,.8f,.35f);point(p,10,.8f,.65f);point(p,11,.65f,.4f);point(p,12,.65f,.6f);point(p,13,.8f,.4f);point(p,14,.8f,.6f);point(p,15,.95f,.4f);point(p,16,.95f,.6f);return p;}
+ static void point(float[][] p,int id,float y,float x){p[id][0]=y;p[id][1]=x;}
+ public static LocalMotion.Frame pose(String kind,boolean down){float[][] p=body();List<LocalMotion.ObjectBox> objects=new ArrayList<>();if(kind.equals("raise")){if(down){point(p,9,.05f,.35f);point(p,10,.05f,.65f);}}else if(kind.equals("curl")){if(down){point(p,9,.4f,.35f);point(p,10,.4f,.65f);}}else if(kind.equals("jack")){point(p,15,.95f,down?.1f:.47f);point(p,16,.95f,down?.9f:.53f);if(down){point(p,9,.05f,.3f);point(p,10,.05f,.7f);}}else if(kind.equals("squat")){if(down){point(p,11,.65f,.3f);point(p,12,.65f,.7f);point(p,13,.65f,.5f);point(p,14,.65f,.5f);point(p,15,.95f,.5f);point(p,16,.95f,.5f);}}else if(kind.equals("plank")||kind.equals("pushup")){for(int side=0;side<2;side++){float x=side*.04f;point(p,5+side,down?.55f:.4f,.2f+x);point(p,7+side,down?.7f:.55f,.2f+x);point(p,9+side,.7f,(down?.4f:.2f)+x);point(p,11+side,down?.57f:.43f,.5f+x);point(p,15+side,down?.6f:.45f,.8f+x);}}else if(kind.equals("book")){objects.add(new LocalMotion.ObjectBox("book",.9f,.3f,.5f,.7f,.8f));}else if(kind.equals("drink")){if(down){point(p,9,.21f,.5f);objects.add(new LocalMotion.ObjectBox("bottle",.9f,.45f,.15f,.55f,.3f));}else objects.add(new LocalMotion.ObjectBox("bottle",.9f,.25f,.7f,.45f,.9f));}return new LocalMotion.Frame(p,.75f,objects);}
+ static void feed(LocalMotion m,LocalMotion.Frame f,long a,long b){for(long t=a;t<=b;t+=100)m.observe(t,t+10,f);}
+
+}

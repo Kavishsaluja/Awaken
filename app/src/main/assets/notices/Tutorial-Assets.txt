@@ -1,0 +1,18 @@
+AWAKEN — VISUAL TUTORIAL ASSETS
+
+Generated offline monochrome manga/manhwa illustrations and glyphs created for this project on 27 December 2026. No network access, downloads, or API keys are used at runtime.
+
+Hero illustrations (720px grayscale WebP, res/drawable-nodpi/):
+- tut_img_home.webp    — Sanctuary Home monolith & orbital halo
+- tut_img_apps.webp    — Orbital app-drawer constellation
+- tut_img_quests.webp  — Floating daily quest plaques & water prism
+- tut_img_camera.webp  — Pose-tracking squat wireframe & viewfinder
+- tut_img_guard.webp   — Fractured Quest Guard lock seal
+- tut_img_arise.webp   — Monarch crown & rising eclipse halo
+
+Glyph icons (192x192 white RGBA PNG, res/drawable-nodpi/):
+- tut_ico_home.png     — Sanctuary portal crest
+- tut_ico_quests.png   — Angular checklist scroll
+- tut_ico_guard.png    — Fractured hexagonal shield
+
+Remaining slide badges and micro-pill icons use Awaken's bundled native NeonIcon vector glyphs for stroke-weight consistency (image generation quota hit before generating additional individual glyph images).

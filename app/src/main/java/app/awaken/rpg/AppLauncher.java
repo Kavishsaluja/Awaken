@@ -1,0 +1,10 @@
+package app.awaken.rpg;
+import android.app.*;import android.content.*;import android.content.pm.*;import android.os.*;import android.graphics.Rect;
+/** Canonical HOME launch route, with a current-profile intent fallback and local diagnostics. */
+public final class AppLauncher {
+ public static String open(Activity home,AppCatalog.Entry entry){return open(home,entry,null);}
+ public static String open(Activity home,AppCatalog.Entry entry,android.view.View source){Rect bounds=null;Bundle options=null;if(source!=null&&source.isShown()&&source.getWidth()>0&&source.getHeight()>0){Rect visible=new Rect();if(source.getGlobalVisibleRect(visible)){bounds=visible;if(SystemUi.motion(home))options=ActivityOptions.makeScaleUpAnimation(source,0,0,source.getWidth(),source.getHeight()).toBundle();}}String route="LauncherApps";Exception first=null;try{LauncherApps service=home.getSystemService(LauncherApps.class);if(service==null)throw new IllegalStateException("Launcher service unavailable");if(!service.isActivityEnabled(entry.component,android.os.Process.myUserHandle()))throw new ActivityNotFoundException("Activity disabled");service.startMainActivity(entry.component,android.os.Process.myUserHandle(),bounds,options);record(home,entry.pkg,route,"requested");return route;}catch(Exception e){first=e;}
+  try{route="Explicit launcher intent";Intent i=new Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_LAUNCHER).setComponent(entry.component);i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK|Intent.FLAG_ACTIVITY_RESET_TASK_IF_NEEDED);home.startActivity(i,options);record(home,entry.pkg,route,"requested");return route;}catch(Exception e){String reason=first.getClass().getSimpleName()+" / "+e.getClass().getSimpleName();record(home,entry.pkg,route,reason);throw new IllegalStateException("Android could not open "+entry.label+" ("+reason+"). Check App info and retry.");}
+ }
+ static void record(Context c,String pkg,String route,String state){c.getSharedPreferences("launch_diagnostics",0).edit().putString("last",java.time.LocalTime.now().withNano(0)+" · "+pkg+" · "+route+" · "+state).apply();}
+}

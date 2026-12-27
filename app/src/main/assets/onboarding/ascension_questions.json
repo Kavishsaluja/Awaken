@@ -1,0 +1,700 @@
+{
+  "source": "User-supplied ASCENSION 2.0.12 APK; Hermes function 4638 literal data",
+  "questions": [
+    {
+      "id": "NAME",
+      "type": "name_input",
+      "title": "Welcome to Awaken.",
+      "subtitle": "",
+      "multi": false,
+      "max": 1,
+      "when": [],
+      "options": []
+    },
+    {
+      "id": "GENDER",
+      "type": "select",
+      "title": "What is your gender?",
+      "subtitle": "",
+      "multi": false,
+      "max": 1,
+      "when": [],
+      "options": [
+        {
+          "id": "m",
+          "label": "Male"
+        },
+        {
+          "id": "f",
+          "label": "Female"
+        },
+        {
+          "id": "o",
+          "label": "Other / Prefer not to say"
+        }
+      ]
+    },
+    {
+      "id": "SOURCE",
+      "type": "select",
+      "title": "Where did you find us?",
+      "subtitle": "",
+      "multi": false,
+      "max": 1,
+      "when": [],
+      "options": [
+        {
+          "id": "so_tiktok",
+          "label": "TikTok"
+        },
+        {
+          "id": "so_instagram",
+          "label": "Instagram"
+        },
+        {
+          "id": "so_youtube",
+          "label": "YouTube"
+        }
+      ]
+    },
+    {
+      "id": "MOMENT",
+      "type": "select",
+      "title": "How would you describe your life right now?",
+      "subtitle": "",
+      "multi": false,
+      "max": 1,
+      "when": [],
+      "options": [
+        {
+          "id": "mo_happy",
+          "label": "I am satisfied with my life"
+        },
+        {
+          "id": "mo_good",
+          "label": "I am fine, but I want better"
+        },
+        {
+          "id": "mo_meh",
+          "label": "Neither good nor bad, getting by"
+        },
+        {
+          "id": "mo_sad",
+          "label": "Low, and rarely happy"
+        },
+        {
+          "id": "mo_worst",
+          "label": "At my worst, I need help"
+        }
+      ]
+    },
+    {
+      "id": "AREAS",
+      "type": "select",
+      "title": "Which areas of your life need the most attention now?",
+      "subtitle": "Pick up to three. Most important first.",
+      "multi": true,
+      "max": 3,
+      "when": [],
+      "options": [
+        {
+          "id": "ar_fitness",
+          "label": "Health and fitness"
+        },
+        {
+          "id": "ar_mental",
+          "label": "Mental health and wellbeing"
+        },
+        {
+          "id": "ar_career",
+          "label": "Career and productivity"
+        },
+        {
+          "id": "ar_habits",
+          "label": "Discipline and habits"
+        },
+        {
+          "id": "ar_social",
+          "label": "Relationships and social life"
+        },
+        {
+          "id": "ar_learn",
+          "label": "Study and learning"
+        },
+        {
+          "id": "ar_purpose",
+          "label": "Purpose and growth"
+        },
+        {
+          "id": "ar_crisis",
+          "label": "Rebuilding myself from zero"
+        }
+      ]
+    },
+    {
+      "id": "CAREER_STAGE",
+      "type": "select",
+      "title": "Where are you at?",
+      "subtitle": "",
+      "multi": false,
+      "max": 1,
+      "when": [
+        "ar_career"
+      ],
+      "options": [
+        {
+          "id": "cs_student",
+          "label": "Studying"
+        },
+        {
+          "id": "cs_start",
+          "label": "Starting my career"
+        },
+        {
+          "id": "cs_stuck",
+          "label": "Halfway there and stuck"
+        },
+        {
+          "id": "cs_founder",
+          "label": "Building something of my own"
+        },
+        {
+          "id": "cs_between",
+          "label": "Between jobs"
+        }
+      ]
+    },
+    {
+      "id": "CAREER_PAIN",
+      "type": "select",
+      "title": "What is your biggest problem at work?",
+      "subtitle": "",
+      "multi": false,
+      "max": 1,
+      "when": [
+        "ar_career"
+      ],
+      "options": [
+        {
+          "id": "cp_time",
+          "label": "Managing time"
+        },
+        {
+          "id": "cp_focus",
+          "label": "Focusing without getting distracted"
+        },
+        {
+          "id": "cp_procr",
+          "label": "Leaving everything for later"
+        },
+        {
+          "id": "cp_energy",
+          "label": "Running out of energy"
+        },
+        {
+          "id": "cp_balance",
+          "label": "Separating work and life"
+        }
+      ]
+    },
+    {
+      "id": "CAREER_WIN",
+      "type": "select",
+      "title": "Which outcome matters most to you?",
+      "subtitle": "",
+      "multi": false,
+      "max": 1,
+      "when": [
+        "ar_career"
+      ],
+      "options": [
+        {
+          "id": "cw_promo",
+          "label": "A promotion"
+        },
+        {
+          "id": "cw_side",
+          "label": "Getting my project off the ground"
+        },
+        {
+          "id": "cw_energy",
+          "label": "Getting through the day with energy"
+        },
+        {
+          "id": "cw_time",
+          "label": "Owning my time"
+        },
+        {
+          "id": "cw_skill",
+          "label": "Learning something worth it"
+        }
+      ]
+    },
+    {
+      "id": "BAD_HABIT",
+      "type": "select",
+      "title": "Which habit is costing you the most?",
+      "subtitle": "",
+      "multi": false,
+      "max": 1,
+      "when": [
+        "ar_habits",
+        "ar_crisis"
+      ],
+      "options": [
+        {
+          "id": "bh_phone",
+          "label": "Phone and social media"
+        },
+        {
+          "id": "bh_porn",
+          "label": "Pornography"
+        },
+        {
+          "id": "bh_smoke",
+          "label": "Smoking or vaping"
+        },
+        {
+          "id": "bh_games",
+          "label": "Video games"
+        },
+        {
+          "id": "bh_food",
+          "label": "Junk food"
+        },
+        {
+          "id": "bh_alcohol",
+          "label": "Alcohol"
+        },
+        {
+          "id": "bh_procr",
+          "label": "Putting everything off until tomorrow"
+        }
+      ]
+    },
+    {
+      "id": "TRIES",
+      "type": "select",
+      "title": "How many times have you tried to change it?",
+      "subtitle": "",
+      "multi": false,
+      "max": 1,
+      "when": [
+        "ar_habits",
+        "ar_crisis"
+      ],
+      "options": [
+        {
+          "id": "tr_first",
+          "label": "This is the first time"
+        },
+        {
+          "id": "tr_few",
+          "label": "Once or twice"
+        },
+        {
+          "id": "tr_some",
+          "label": "Three to five"
+        },
+        {
+          "id": "tr_lost",
+          "label": "I have lost count"
+        }
+      ]
+    },
+    {
+      "id": "RELAPSE",
+      "type": "select",
+      "title": "What makes you slip back?",
+      "subtitle": "",
+      "multi": false,
+      "max": 1,
+      "when": [
+        "ar_habits",
+        "ar_crisis"
+      ],
+      "options": [
+        {
+          "id": "re_stress",
+          "label": "Stress"
+        },
+        {
+          "id": "re_bored",
+          "label": "Boredom"
+        },
+        {
+          "id": "re_alone",
+          "label": "Being alone"
+        },
+        {
+          "id": "re_night",
+          "label": "Nights"
+        },
+        {
+          "id": "re_social",
+          "label": "The people around me"
+        }
+      ]
+    },
+    {
+      "id": "STUDY_STAGE",
+      "type": "select",
+      "title": "What are you studying right now?",
+      "subtitle": "",
+      "multi": false,
+      "max": 1,
+      "when": [
+        "ar_learn"
+      ],
+      "options": [
+        {
+          "id": "ss_school",
+          "label": "High school"
+        },
+        {
+          "id": "ss_uni",
+          "label": "University"
+        },
+        {
+          "id": "ss_exam",
+          "label": "A public exam or a test"
+        },
+        {
+          "id": "ss_self",
+          "label": "On my own"
+        },
+        {
+          "id": "ss_cert",
+          "label": "A professional certification"
+        }
+      ]
+    },
+    {
+      "id": "STUDY_PAIN",
+      "type": "select",
+      "title": "What do you find hardest?",
+      "subtitle": "",
+      "multi": false,
+      "max": 1,
+      "when": [
+        "ar_learn"
+      ],
+      "options": [
+        {
+          "id": "sp_focus",
+          "label": "Focusing"
+        },
+        {
+          "id": "sp_procr",
+          "label": "Getting myself to study"
+        },
+        {
+          "id": "sp_over",
+          "label": "Everything on my plate overwhelms me"
+        },
+        {
+          "id": "sp_memory",
+          "label": "I forget what I study"
+        },
+        {
+          "id": "sp_motiv",
+          "label": "I do not see the point"
+        }
+      ]
+    },
+    {
+      "id": "STUDY_BLOCK",
+      "type": "select",
+      "title": "And what gets in the way most?",
+      "subtitle": "",
+      "multi": false,
+      "max": 1,
+      "when": [
+        "ar_learn"
+      ],
+      "options": [
+        {
+          "id": "sb_phone",
+          "label": "The phone"
+        },
+        {
+          "id": "sb_noplan",
+          "label": "I have no plan"
+        },
+        {
+          "id": "sb_place",
+          "label": "Where I study"
+        },
+        {
+          "id": "sb_anxiety",
+          "label": "The pressure to perform"
+        },
+        {
+          "id": "sb_tired",
+          "label": "I get there exhausted"
+        }
+      ]
+    },
+    {
+      "id": "PROUD",
+      "type": "select",
+      "title": "When did you last feel proud of yourself?",
+      "subtitle": "",
+      "multi": false,
+      "max": 1,
+      "when": [],
+      "options": [
+        {
+          "id": "pr_today",
+          "label": "Today"
+        },
+        {
+          "id": "pr_days",
+          "label": "A few days ago"
+        },
+        {
+          "id": "pr_weeks",
+          "label": "A few weeks ago"
+        },
+        {
+          "id": "pr_months",
+          "label": "Months ago"
+        },
+        {
+          "id": "pr_never",
+          "label": "So long ago I cannot remember"
+        }
+      ]
+    },
+    {
+      "id": "SLEEP",
+      "type": "select",
+      "title": "How do you sleep?",
+      "subtitle": "",
+      "multi": false,
+      "max": 1,
+      "when": [],
+      "options": [
+        {
+          "id": "sl_good",
+          "label": "Well, and I wake up rested"
+        },
+        {
+          "id": "sl_ok",
+          "label": "Could be better"
+        },
+        {
+          "id": "sl_bad",
+          "label": "I struggle often"
+        },
+        {
+          "id": "sl_chaos",
+          "label": "My schedule is a mess"
+        }
+      ]
+    },
+    {
+      "id": "SLEEP_HELP",
+      "type": "select",
+      "title": "Do you want help with sleep?",
+      "subtitle": "",
+      "multi": false,
+      "max": 1,
+      "when": [],
+      "options": [
+        {
+          "id": "sh_early",
+          "label": "Yes, I want to get up earlier"
+        },
+        {
+          "id": "sh_enough",
+          "label": "Yes, I want to sleep enough"
+        },
+        {
+          "id": "sh_no",
+          "label": "No, I would rather focus on something else"
+        }
+      ]
+    },
+    {
+      "id": "FOOD",
+      "type": "select",
+      "title": "And how do you eat most days?",
+      "subtitle": "",
+      "multi": false,
+      "max": 1,
+      "when": [],
+      "options": [
+        {
+          "id": "fo_good",
+          "label": "Pretty well"
+        },
+        {
+          "id": "fo_try",
+          "label": "I try, but I am not consistent"
+        },
+        {
+          "id": "fo_fast",
+          "label": "Mostly fast food"
+        },
+        {
+          "id": "fo_none",
+          "label": "I do not think about what I eat"
+        }
+      ]
+    },
+    {
+      "id": "PREDICT",
+      "type": "select",
+      "title": "What are your days like?",
+      "subtitle": "",
+      "multi": false,
+      "max": 1,
+      "when": [],
+      "options": [
+        {
+          "id": "pd_same",
+          "label": "The same, same routine"
+        },
+        {
+          "id": "pd_mostly",
+          "label": "Similar, with the odd surprise"
+        },
+        {
+          "id": "pd_weekly",
+          "label": "They change every week"
+        },
+        {
+          "id": "pd_shifts",
+          "label": "Shift work or nights"
+        },
+        {
+          "id": "pd_chaos",
+          "label": "Right now, a mess"
+        }
+      ]
+    },
+    {
+      "id": "SELF",
+      "type": "select",
+      "title": "Which describes you best today?",
+      "subtitle": "",
+      "multi": false,
+      "max": 1,
+      "when": [],
+      "options": [
+        {
+          "id": "se_start",
+          "label": "I struggle to even start the basics"
+        },
+        {
+          "id": "se_basic",
+          "label": "I do the basics, but I need structure"
+        },
+        {
+          "id": "se_disc",
+          "label": "I am already disciplined, I want to sharpen"
+        },
+        {
+          "id": "se_high",
+          "label": "I want a high-performance plan"
+        }
+      ]
+    },
+    {
+      "id": "TRUTH",
+      "type": "select",
+      "title": "Which of the two feels most yours?",
+      "subtitle": "",
+      "multi": false,
+      "max": 1,
+      "when": [],
+      "options": [
+        {
+          "id": "tt_person",
+          "label": "I want to become someone who lives with discipline"
+        },
+        {
+          "id": "tt_result",
+          "label": "I want to reach my goals and see results"
+        }
+      ]
+    },
+    {
+      "id": "VALUES",
+      "type": "select",
+      "title": "What matters most to you right now?",
+      "subtitle": "Pick up to three.",
+      "multi": true,
+      "max": 3,
+      "when": [],
+      "options": [
+        {
+          "id": "va_health",
+          "label": "Health and energy"
+        },
+        {
+          "id": "va_peace",
+          "label": "Peace of mind"
+        },
+        {
+          "id": "va_success",
+          "label": "Achieving what I set out to do"
+        },
+        {
+          "id": "va_freedom",
+          "label": "Freedom and independence"
+        },
+        {
+          "id": "va_purpose",
+          "label": "Faith and purpose"
+        },
+        {
+          "id": "va_belong",
+          "label": "People and belonging"
+        },
+        {
+          "id": "va_growth",
+          "label": "Growing as a person"
+        }
+      ]
+    },
+    {
+      "id": "CONFIDENCE",
+      "type": "slider",
+      "title": "How confident are you about keeping a routine?",
+      "subtitle": "There is no right answer.",
+      "multi": false,
+      "max": 1,
+      "when": [],
+      "options": []
+    },
+    {
+      "id": "CHALLENGE",
+      "type": "select",
+      "title": "How hard do you want us to push?",
+      "subtitle": "",
+      "multi": false,
+      "max": 1,
+      "when": [],
+      "options": [
+        {
+          "id": "ch_soft",
+          "label": "No pressure, step by step"
+        },
+        {
+          "id": "ch_steady",
+          "label": "Steady growth"
+        },
+        {
+          "id": "ch_push",
+          "label": "Push me, I can take it"
+        },
+        {
+          "id": "ch_all",
+          "label": "All or nothing, maximum challenge"
+        }
+      ]
+    }
+  ]
+}

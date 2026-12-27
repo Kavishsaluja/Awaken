@@ -1,0 +1,48 @@
+# Build outputs & packages
+build/
+out/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.log
+
+# Private signing keys & secrets (NEVER commit)
+signing/
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+.env
+.env.*
+local.properties
+
+# Local reverse-engineering / reference research dumps (excluded per LICENSE)
+analysis/
+research/
+
+# Keep current release screenshots for README; exclude raw historical logs & dumps
+validation/*
+!validation/anime101/
+validation/anime101/*
+!validation/anime101/screens/
+!validation/sentinel102/
+validation/sentinel102/*
+!validation/sentinel102/screens/
+
+# Leftover transfer / staging files
+third_party/mediapipe/lib/.*
+*.oOlsb0
+
+# OS / editor / Python caches
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+__pycache__/
+*.pyc

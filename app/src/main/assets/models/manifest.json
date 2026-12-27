@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "runtime": "MediaPipe 0.10.32 + LiteRT 1.4.2 bundled CPU",
+  "models": [
+    {
+      "asset": "movenet_lightning_int8.tflite",
+      "bytes": 2894840,
+      "sha256": "cd7cc22fa946e5d146a7b98d496853e1923e22828d3972d579973f27f91bb105"
+    },
+    {
+      "asset": "pose_landmarker_full.task",
+      "bytes": 9398198,
+      "sha256": "5134a3aad27a58b93da0088d431f366da362b44e3ccfbe3462b3827a839011b1"
+    },
+    {
+      "asset": "pose_landmarker_lite.task",
+      "bytes": 5777746,
+      "sha256": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a"
+    },
+    {
+      "asset": "ssd_mobilenet_v1.tflite",
+      "bytes": 4185175,
+      "sha256": "cbdecd08b44c5dea3821f77c5468e2936ecfbf43cde0795a2729fdb43401e58b"
+    }
+  ]
+}

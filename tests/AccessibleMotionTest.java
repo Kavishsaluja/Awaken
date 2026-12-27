@@ -1,0 +1,15 @@
+import app.awaken.rpg.*;
+/** Measured imperfect cycles count; absence, jitter and stale data still do not. */
+public final class AccessibleMotionTest {
+ static int checks;static void ok(boolean b,String s){if(!b)throw new AssertionError(s);checks++;}static void feed(LocalMotion m,LocalMotion.Frame f,long a,long b){for(long t=a;t<=b;t+=100)m.observe(t,t+10,f);}static void point(float[][] p,int i,float y,float x){p[i][0]=y;p[i][1]=x;}
+ public static void main(String[] args){
+  LocalMotion squat=new LocalMotion("squat",10,1);LocalMotion.Frame start=LocalMotionTest.pose("squat",false),limited=LocalMotionTest.pose("squat",false);point(limited.points,13,.76f,.51f);point(limited.points,14,.76f,.71f);feed(squat,start,0,600);feed(squat,limited,700,1900);feed(squat,start,2000,13000);ok(squat.reps==1,"limited but recognizable squat cycle counts: "+squat.metrics+" / "+squat.lastRep);ok(squat.lastRepScore>=20&&squat.lastRepScore<100,"limited range has a lower estimated score");ok(squat.complete(),"lower score never blocks the completed movement goal");ok(squat.averageFormScore()==squat.lastRepScore,"session score records the actual rep");ok(squat.snapshot().formScore==squat.lastRepScore,"saved snapshot carries the estimate");
+  LocalMotion push=new LocalMotion("pushup",10,1);LocalMotion.Frame badA=LocalMotionTest.pose("pushup",false),badB=LocalMotionTest.pose("pushup",true);point(badA.points,11,.57f,.5f);point(badA.points,12,.59f,.54f);point(badB.points,11,.63f,.5f);point(badB.points,12,.65f,.54f);feed(push,badA,0,600);feed(push,badB,700,1900);feed(push,badA,2000,13000);ok(push.reps==1,"visible elbow cycle counts with imperfect body line");ok(push.lastRepScore<100,"body-line departure reduces the estimated score");ok(push.complete(),"imperfect tracked form earns real progress");
+  LocalMotion empty=new LocalMotion("squat",10,1);LocalMotion.Frame hidden=LocalMotionTest.pose("squat",true);for(float[] p:hidden.points)p[2]=.1f;feed(empty,hidden,0,15000);ok(empty.reps==0&&empty.observedMs==0&&empty.formScore<0,"no body means no reps, time or invented score");
+  LocalMotion stale=new LocalMotion("pushup",10,1);for(long t=0;t<13000;t+=100)stale.observe(t,t+2000,badB);ok(stale.reps==0&&stale.observedMs==0,"forgiving form never accepts stale observations");
+  LocalMotion still=new LocalMotion("squat",10,1);feed(still,limited,0,20000);ok(still.reps==0&&!still.complete(),"one static partial position is never a repetition");
+  LocalMotion jitter=new LocalMotion("squat",10,1);feed(jitter,start,0,700);LocalMotion.Frame near=LocalMotionTest.pose("squat",false);point(near.points,13,.8f,.41f);point(near.points,14,.8f,.61f);for(long t=800;t<15000;t+=100)jitter.observe(t,t+10,t%200==0?start:near);ok(jitter.reps==0,"small standing jitter never becomes reps");
+  LocalMotion hold=new LocalMotion("plank",10,0);feed(hold,badA,0,13000);ok(hold.complete()&&hold.averageFormScore()<100,"recognizable imperfect hold advances with a lower score");
+  System.out.println("PASS "+checks+" accessible repetition / form-estimate / stale-frame assertions");
+ }
+}

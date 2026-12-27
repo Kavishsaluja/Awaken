@@ -1,0 +1,4 @@
+<resources>
+ <string name="guard_description">Voluntary quest-based app gate. Awaken notices foreground app package names to cover only the apps you select until their linked quest is complete. It does not retrieve screen text, screenshots, passwords or typed input. No data leaves your phone. Disable the service, turn penalty mode off, or use the 15-minute emergency release at any time. Phone, Android settings, keyboards and launchers are protected.</string>
+ <string name="wallpaper_description">ARISE. A minimal Solo Leveling quotation on an original dark typographic background. Rendered locally with no image downloads.</string>
+</resources>

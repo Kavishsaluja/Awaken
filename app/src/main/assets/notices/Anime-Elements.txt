@@ -1,0 +1,17 @@
+AWAKEN 10.1 — ANIME ELEMENTS
+
+Original hunter illustration: created for this project with built-in image generation, 27 October 2026. It depicts an original character. The generation prompt and provenance are in Anime-Asset-Sources.md in the source project.
+
+Slash desaturated.png — MetaShinryu / OpenGameArt, Creative Commons Zero (CC0).
+Source: https://opengameart.org/content/slash-effect
+Download: https://opengameart.org/sites/default/files/Slash%20desaturated.png
+SHA-256: c087fd043198d1d61c6fc2f508970614d2427f58503ec2b043921f035d8a6ec6
+
+Anime reward cue: doorOpen_001.ogg. Awakening cue: forceField_001.ogg.
+Kenney Sci-fi Sounds, Creative Commons Zero (CC0).
+Source: https://kenney.nl/assets/sci-fi-sounds
+Original pack license is preserved in third_party/anime/Kenney-Sci-Fi-License.txt.
+
+Display typography: Rajdhani by Indian Type Foundry, SIL Open Font License 1.1. The existing font and notice are retained.
+
+The two user-provided MP4 files informed layout/motion choices. Their footage and audio are not embedded in the APK. The app ships original character art and the specifically credited CC0 resources instead.

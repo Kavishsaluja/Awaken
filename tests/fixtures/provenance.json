@@ -1,0 +1,13 @@
+{
+  "source": "https://mediapipe.dev/images/mobile/pose_classification_pushups_and_squats.gif",
+  "reference": {
+    "pushup": 5,
+    "squat": 5
+  },
+  "frames_per_half": 57,
+  "duration_ms": 5700,
+  "host_runtime": "MediaPipe Python 1.1.1 CPU",
+  "android_runtime": "MediaPipe Tasks 0.10.32 (separate native image endpoint checks)",
+  "bundle_sha256": "5134a3aad27a58b93da0088d431f366da362b44e3ccfbe3462b3827a839011b1",
+  "notes": "Source GIF cropped into upper push-up and lower squat halves. Frozen CSVs contain actual model outputs, not hand-authored landmark paths. This small overlaid compressed demo is a regression fixture, not population accuracy validation. The Android native endpoint test repeats measured endpoint output with synthetic timing explicitly."
+}

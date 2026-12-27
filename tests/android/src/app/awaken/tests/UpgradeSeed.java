@@ -1,0 +1,3 @@
+package app.awaken.tests;
+import android.app.*;import android.os.*;import app.awaken.rpg.*;
+public class UpgradeSeed extends Instrumentation {public void onCreate(Bundle b){super.onCreate(b);start();}public void onStart(){Store s=new Store(getTargetContext());Store.Quest q=s.quests(true).get(0);if(q.value<q.target)s.advance(q);getTargetContext().getSharedPreferences("awaken",0).edit().putBoolean("welcomed",true).putBoolean("launcher_intro",true).putString("name","JINWOO").putInt("upgrade_xp",s.total()).commit();s.close();Bundle b=new Bundle();b.putString("stream","UPGRADE SEED SAVED");finish(Activity.RESULT_OK,b);}}

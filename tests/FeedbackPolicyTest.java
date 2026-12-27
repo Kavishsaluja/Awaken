@@ -1,0 +1,5 @@
+package app.awaken.rpg;
+public final class FeedbackPolicyTest {
+ static int checks;static void ok(boolean value,String label){if(!value)throw new AssertionError(label);checks++;}
+ public static void main(String[] args){ok(FeedbackPolicy.sound(true,2,8,false,true),"normal mode allows short feedback");ok(!FeedbackPolicy.sound(false,2,8,false,false),"player mute");ok(!FeedbackPolicy.sound(true,0,8,false,false),"silent mode");ok(!FeedbackPolicy.sound(true,1,8,false,false),"vibrate mode");ok(!FeedbackPolicy.sound(true,2,0,false,false),"zero media volume");ok(!FeedbackPolicy.sound(true,2,8,true,true),"no extra tap sounds over a screen reader");ok(FeedbackPolicy.sound(true,2,8,true,false),"meaningful non-tap cue still permitted");for(int level=-10;level<=110;level++){float gain=FeedbackPolicy.level(level,false,.48f);ok(gain>=0&&gain<=.55f,"bounded gain");ok(FeedbackPolicy.level(level,true,.48f)<=gain,"taps are quieter");}ok(FeedbackPolicy.level(0,false,.48f)==0,"volume zero is silent");System.out.println("PASS "+checks+" silent mode / screen reader / gain policy checks");}
+}
